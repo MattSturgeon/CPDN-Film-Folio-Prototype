@@ -1,2 +1,37 @@
-# Creative Process bootcamp project
+# CPDN Film Folio
+
+A prototype exploring how a film's essential details, credits and achievements can be presented clearly alongside its story.
+
+## Context
+
+This is an independent learning prototype developed as part of the Creative Process Software Development bootcamp,
+in response to Directors Notes' [Brief 3: Film Folio](https://github.com/glowkeeper/creative-process-software-bootcamp-nov26/blob/fdc6746948caf7638984ee8bd30df1804a5c518a/docs/weeks/week-01/project-briefs.md#brief-3-film-folio).
+
+It is not production software for the live [Directors Notes website](https://directorsnotes.com/).
+
+## Opportunity
+
+Important information about a film can be difficult to find when it is buried inside a long interview.
+Film Folio explores a clear, readable way to bring that information together.
+
+## Intended Visitor
+
+Someone reading about a film who wants to quickly understand its key details, credits and achievements.
+
+## Scope
+
+The initial prototype presents one fictional film, including its title, description, runtime, form, country and a short credit list.
+The information will be organised into a clear visual hierarchy.
+
+## Data and Assets
+
+The prototype uses [course-provided mock data and assets](https://github.com/glowkeeper/creative-process-software-bootcamp-nov26/tree/36c289e2bdeaf68abcda1dbae784c19071847ef0/datasets/fictional-film-archive).
+It does not use real Directors Notes content or assets.
+
+Additional openly licensed assets may be considered if needed.
+
+## Status
+
+Initial planning and project setup.
+
 
