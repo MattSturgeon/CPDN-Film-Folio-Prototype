@@ -1,12 +1,90 @@
 {
   "id": "film-01",
   "title": "The Quiet Cartographer",
+  "slug": "the-quiet-cartographer",
   "year": 2023,
+  "published": "2023-01-01",
+  "editorialType": "Festival Coverage",
   "runtimeSeconds": 684,
   "form": "Documentary",
-  "genre": "Essay Film",
+  "genres": [
+    "Essay Film"
+  ],
+  "themes": [
+    "Memory",
+    "Place"
+  ],
+  "techniques": [
+    "Archive Footage",
+    "16mm"
+  ],
   "country": "Ireland",
+  "filmingCountry": "Ireland",
+  "storyLocation": "Coast",
+  "shootingFormat": "16mm",
+  "colour": "Colour",
+  "aspectRatio": "4:3",
+  "popularity": 4,
   "synopsis": "A mapmaker records disappearing paths along a changing coastline.",
   "poster": "images/film-01.svg",
-  "posterAlt": "Poster artwork for The Quiet Cartographer"
+  "posterAlt": "Poster artwork for The Quiet Cartographer",
+  "directorIds": [
+    "person-01"
+  ],
+  "companyIds": [
+    "company-01"
+  ],
+  "credits": [
+    {
+      "personId": "person-001",
+      "name": "Amina Adebayo",
+      "role": "Director",
+      "billing": 1
+    },
+    {
+      "personId": "person-043",
+      "name": "Farah Jensen",
+      "role": "Producer",
+      "billing": 2
+    },
+    {
+      "personId": "person-044",
+      "name": "Gia Chen",
+      "role": "Cinematography",
+      "billing": 3
+    },
+    {
+      "personId": "person-045",
+      "name": "Hugo Flores",
+      "role": "Editing",
+      "billing": 4
+    }
+  ],
+  "companies": [
+    {
+      "id": "company-001",
+      "name": "Lantern Field Films",
+      "slug": "lantern-field-films",
+      "country": "United Kingdom",
+      "foundedYear": 1998
+    }
+  ],
+  "honours": [
+    {
+      "bodyId": "festival-001",
+      "bodyType": "Festival",
+      "name": "Northbank Short Film Festival",
+      "result": "Official Selection",
+      "year": 2023,
+      "section": "Official Programme"
+    },
+    {
+      "bodyId": "award-001",
+      "bodyType": "Award",
+      "name": "Fictional New Voice Award",
+      "result": "Nominated",
+      "year": 2023,
+      "section": "Short Film"
+    }
+  ]
 }
