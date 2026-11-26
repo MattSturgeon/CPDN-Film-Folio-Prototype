@@ -1,0 +1,44 @@
+name: Bug report
+description: Report something that is not working as expected
+type: bug
+body:
+  - type: textarea
+    id: what-is-wrong
+    attributes:
+      label: What is wrong?
+      description: Describe the problem you see.
+    validations:
+      required: true
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: What should someone do to see the problem?
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened instead?
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: |
+        ## Done when
+
+        - [ ] The problem is reproduced
+        - [ ] A fix is checked in the browser
+        - [ ] The same steps now give the expected result

@@ -1,0 +1,29 @@
+name: Task
+description: A small piece of work for the Film Folio prototype
+type: task
+body:
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: Who is this for, and what should it help them understand or do?
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: List three to five things someone can check in the browser.
+      placeholder: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: leave-for-later
+    attributes:
+      label: Leave for later
+      description: What are you deliberately not doing in this issue?
+    validations:
+      required: false
