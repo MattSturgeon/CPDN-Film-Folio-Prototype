@@ -1,0 +1,52 @@
+:root {
+  color-scheme: light;
+  --color-background: #ffffff;
+  --color-text: #1e1e1e;
+  --color-muted: #666666;
+  --color-accent: #007a4d;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --color-background: #1e1e1e;
+    --color-text: #f4f4f4;
+    --color-muted: #b8b8b8;
+    --color-accent: #00ff7d;
+  }
+}
+
+body {
+  color: var(--color-text);
+  background-color: var(--color-background);
+  font-family: "Open Sans", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Montserrat", sans-serif;
+}
+
+h1,
+h3 {
+  font-weight: 400;
+}
+
+h2 {
+  font-weight: 700;
+}
+
+.film-details dt,
+.film-credits dt {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+a {
+  color: var(--color-accent);
+}
+
+footer {
+  color: var(--color-muted);
+}

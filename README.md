@@ -30,6 +30,10 @@ It does not use real Directors Notes content or assets.
 
 Additional openly licensed assets may be considered if needed.
 
+## Fonts
+
+The prototype uses Montserrat and Open Sans from [Google Fonts](https://fonts.google.com/), both licensed under the SIL Open Font License 1.1.
+
 ## Status
 
 Initial planning and project setup.
