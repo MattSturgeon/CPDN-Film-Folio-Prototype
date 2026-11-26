@@ -1,0 +1,12 @@
+{
+  "id": "film-01",
+  "title": "The Quiet Cartographer",
+  "year": 2023,
+  "runtimeSeconds": 684,
+  "form": "Documentary",
+  "genre": "Essay Film",
+  "country": "Ireland",
+  "synopsis": "A mapmaker records disappearing paths along a changing coastline.",
+  "poster": "images/film-01.svg",
+  "posterAlt": "Poster artwork for The Quiet Cartographer"
+}
