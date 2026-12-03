@@ -4,6 +4,18 @@
   --color-text: #1e1e1e;
   --color-muted: #666666;
   --color-accent: #007a4d;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --page-width: 64rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,14 +29,32 @@
 }
 
 body {
+  margin: 0;
+  padding: var(--space-lg) var(--space-md);
   color: var(--color-text);
   background-color: var(--color-background);
   font-family: "Open Sans", sans-serif;
 }
 
+.site-header,
+main,
+footer {
+  max-width: var(--page-width);
+  margin-inline: auto;
+}
+
+.site-header {
+  margin-bottom: var(--space-lg);
+}
+
+article > header {
+  margin-bottom: var(--space-lg);
+}
+
 h1,
 h2,
 h3 {
+  margin: 0;
   font-family: "Montserrat", sans-serif;
 }
 
@@ -37,10 +67,74 @@ h2 {
   font-weight: 700;
 }
 
+h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.film-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-xl);
+}
+
+.film-story,
+.film-folio {
+  flex: 1 1 20rem;
+  min-width: 0;
+}
+
+.film-story img {
+  display: block;
+  width: 100%;
+  max-width: 22rem;
+  height: auto;
+  margin-bottom: var(--space-md);
+}
+
+.film-story p,
+.film-folio p {
+  margin: 0 0 var(--space-md);
+}
+
+.film-story p:last-child,
+.film-folio p:last-child {
+  margin-bottom: 0;
+}
+
+.film-folio > * + * {
+  margin-top: var(--space-lg);
+}
+
+.film-details,
+.film-credits {
+  margin: 0;
+}
+
+.film-details > div,
+.film-credits > div {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-xs);
+}
+
+.film-details > div:last-child,
+.film-credits > div:last-child {
+  margin-bottom: 0;
+}
+
 .film-details dt,
 .film-credits dt {
+  flex: 0 0 9rem;
+  padding-right: var(--space-sm);
   color: var(--color-accent);
   font-weight: 600;
+}
+
+.film-details dd,
+.film-credits dd {
+  flex: 1 1 8rem;
+  margin: 0;
 }
 
 a {
@@ -48,5 +142,11 @@ a {
 }
 
 footer {
+  margin-top: var(--space-xl);
+  padding-top: var(--space-md);
   color: var(--color-muted);
+}
+
+.copyright {
+  margin: 0;
 }
