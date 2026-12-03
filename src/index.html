@@ -16,71 +16,80 @@
 </header>
 
 
-<!-- TODO: the folio would be <aside> or a <section> if the main article is in a <main> element -->
-<main aria-labelledby="film-details-heading">
-  <article>
-    <header>
-      <h2 id="film-details-heading">Details</h2>
-    </header>
+<main>
+  <div class="film-layout">
+    <article class="film-story" aria-labelledby="film-story-heading">
+      <header>
+        <h2 id="film-story-heading">Story</h2>
+      </header>
 
-    <img
-      src="images/film-01.svg"
-      alt="Poster artwork for The Quiet Cartographer"
-    >
+      <img
+        src="images/film-01.svg"
+        alt="Poster artwork for The Quiet Cartographer"
+      >
 
-    <section aria-labelledby="about-heading">
-      <h3 id="about-heading">About the film</h3>
-      <p>A mapmaker records disappearing paths along a changing coastline.</p>
-    </section>
+      <!-- Placeholder article: story content is not relevant to the prototype. -->
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet.</p>
+      <p>Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Donec ullamcorper nulla non metus auctor fringilla.</p>
+    </article>
 
-    <dl class="film-details" aria-label="Film details">
-      <div class="film-year">
-        <dt>Year</dt>
-        <dd>2023</dd>
-      </div>
-      <div class="film-runtime">
-        <dt>Runtime</dt>
-        <dd>11:24</dd>
-      </div>
-      <div class="film-form">
-        <dt>Form</dt>
-        <dd>Documentary</dd>
-      </div>
-      <div class="film-genre">
-        <dt>Genre</dt>
-        <dd>Essay Film</dd>
-      </div>
-      <div class="film-country">
-        <dt>Country</dt>
-        <dd>Ireland</dd>
-      </div>
-      <div class="film-company">
-        <dt>Production company</dt>
-        <dd>Lantern Field Films</dd>
-      </div>
-    </dl>
+    <section class="film-folio" aria-labelledby="film-folio-heading">
+      <h2 id="film-folio-heading">Film folio</h2>
 
-    <section aria-label="Credits">
-      <dl class="film-credits">
-        <div>
-          <dt>Director</dt>
-          <dd>Amina Adebayo</dd>
+      <section aria-labelledby="about-heading">
+        <h3 id="about-heading">About the film</h3>
+        <p>A mapmaker records disappearing paths along a changing coastline.</p>
+      </section>
+
+      <dl class="film-details" aria-label="Film details">
+        <div class="film-year">
+          <dt>Year</dt>
+          <dd>2023</dd>
         </div>
-        <div>
-          <dt>Producer</dt>
-          <dd>Farah Jensen</dd>
+        <div class="film-runtime">
+          <dt>Runtime</dt>
+          <dd>11:24</dd>
         </div>
-        <div>
-          <dt>Cinematography</dt>
-          <dd>Gia Chen</dd>
+        <div class="film-form">
+          <dt>Form</dt>
+          <dd>Documentary</dd>
         </div>
-        <div>
-          <dt>Editing</dt>
-          <dd>Hugo Flores</dd>
+        <div class="film-genre">
+          <dt>Genre</dt>
+          <dd>Essay Film</dd>
+        </div>
+        <div class="film-country">
+          <dt>Country</dt>
+          <dd>Ireland</dd>
+        </div>
+        <div class="film-company">
+          <dt>Production company</dt>
+          <dd>Lantern Field Films</dd>
         </div>
       </dl>
+
+      <section aria-label="Credits">
+        <dl class="film-credits">
+          <div>
+            <dt>Director</dt>
+            <dd>Amina Adebayo</dd>
+          </div>
+          <div>
+            <dt>Producer</dt>
+            <dd>Farah Jensen</dd>
+          </div>
+          <div>
+            <dt>Cinematography</dt>
+            <dd>Gia Chen</dd>
+          </div>
+          <div>
+            <dt>Editing</dt>
+            <dd>Hugo Flores</dd>
+          </div>
+        </dl>
+      </section>
     </section>
-  </article>
+  </div>
 </main>
 
 <footer>
