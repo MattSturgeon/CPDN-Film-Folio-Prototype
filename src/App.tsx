@@ -2,14 +2,14 @@ import { useEffect } from "react";
 
 function App() {
   useEffect(() => {
-    const elements = document.querySelectorAll("details[data-persist=true]");
+    const elements = document.querySelectorAll<HTMLDetailsElement>("details[data-persist=true]");
 
     /**
      * Initialize a persistent `<details>` element:
      * - Load its open/closed state from `localStorage`.
      * - Register event handlers to persist its open/closed state to `localStorage`.
      */
-    function initPersistentDetailsElement(elem) {
+    function initPersistentDetailsElement(elem: HTMLDetailsElement) {
       const id = elem.getAttribute("id");
       if (!id) {
         console.warn("Details element has no id. Skipping.", elem);
@@ -29,7 +29,7 @@ function App() {
     /**
      * Load the open/closed state of a `<details>` element from `localStorage` and apply it.
      */
-    function loadDetailsOpenState(key, elem) {
+    function loadDetailsOpenState(key: string, elem: HTMLDetailsElement) {
       try {
         const savedState = window.localStorage.getItem(key);
         switch (savedState) {
@@ -54,7 +54,7 @@ function App() {
     /**
      * Save the open/closed state of a `<details>` element to `localStorage`.
      */
-    function saveDetailsOpenState(key, elem) {
+    function saveDetailsOpenState(key: string, elem: HTMLDetailsElement) {
       try {
         window.localStorage.setItem(key, elem.open ? "open" : "closed");
       } catch (error) {
@@ -63,7 +63,9 @@ function App() {
     }
 
     // Initialize persistent `<details>` elements.
-    const cleanups = Array.from(elements, initPersistentDetailsElement).filter(Boolean);
+    const cleanups = Array.from(elements, initPersistentDetailsElement).filter(
+      (cleanup): cleanup is () => void => cleanup !== undefined,
+    );
     return () => {
       cleanups.forEach((cleanup) => cleanup());
     };
