@@ -106,8 +106,7 @@ h3 {
   margin-bottom: var(--space-md);
 }
 
-.film-story p,
-.film-folio p {
+:where(.film-story, .film-folio) p {
   margin: 0 0 var(--space-md);
 }
 
@@ -157,6 +156,11 @@ h3 {
   margin: var(--space-xs) 0 0;
   color: var(--color-muted);
   font-size: 0.875rem;
+  transition: opacity 1s ease;
+}
+
+.copy-credits-status.is-faded {
+  opacity: 0;
 }
 
 .film-details > div,

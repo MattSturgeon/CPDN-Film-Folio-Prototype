@@ -10,6 +10,17 @@
     throw new Error("The copy-credits script requires its button, credits list, and status element.");
   }
 
+  let statusTimeout = 0;
+
+  function setStatus(message) {
+    window.clearTimeout(statusTimeout);
+    status.classList.remove("is-faded");
+    status.textContent = message;
+    statusTimeout = window.setTimeout(() => {
+      status.classList.add("is-faded");
+    }, 3000);
+  }
+
   copyBtn.addEventListener("click", async () => {
     const creditRows = Array.from(creditsList.querySelectorAll(":scope > div"));
     const creditLines = creditRows.map((row) => {
@@ -19,21 +30,21 @@
     });
 
     if (creditLines.length === 0 || creditLines.some((line) => line === "")) {
-      status.textContent = "Credits are unavailable to copy.";
+      setStatus("Credits are unavailable to copy.");
       return;
     }
 
     if (!navigator.clipboard?.writeText) {
-      status.textContent = "Clipboard access is unavailable in this browser.";
+      setStatus("Clipboard access is unavailable in this browser.");
       return;
     }
 
     try {
       await navigator.clipboard.writeText(creditLines.join("\n"));
-      status.textContent = "Credits copied to clipboard.";
+      setStatus("Credits copied to clipboard.");
     } catch (error) {
       console.error("Failed to copy film credits:", error);
-      status.textContent = "Could not copy credits. Check clipboard permissions and try again.";
+      setStatus("Could not copy credits. Check clipboard permissions and try again.");
     }
   });
 })(window, document);
