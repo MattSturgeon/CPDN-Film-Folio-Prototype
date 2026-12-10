@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style/style.css">
+  <script src="copy-credits.js" defer></script>
 </head>
 <body>
 
@@ -68,7 +69,11 @@
         </div>
       </dl>
 
-      <section aria-label="Credits">
+      <section aria-labelledby="credits-heading">
+        <div class="film-credits-header">
+          <h3 id="credits-heading">Credits</h3>
+          <button class="copy-credits-button" type="button">Copy credits</button>
+        </div>
         <dl class="film-credits">
           <div>
             <dt>Director</dt>
@@ -87,6 +92,7 @@
             <dd>Hugo Flores</dd>
           </div>
         </dl>
+        <p class="copy-credits-status is-faded" role="status" aria-live="polite" aria-atomic="true"></p>
       </section>
     </section>
   </div>
