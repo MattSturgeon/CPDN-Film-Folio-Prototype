@@ -106,13 +106,9 @@ h3 {
   margin-bottom: var(--space-md);
 }
 
-:where(.film-story, .film-folio) p {
-  margin: 0 0 var(--space-md);
-}
-
-.film-story p:last-child,
-.film-folio p:last-child {
-  margin-bottom: 0;
+.film-story p,
+.film-folio p {
+  margin-inline: 0;
 }
 
 .film-folio > * + * {
@@ -153,7 +149,6 @@ h3 {
 
 .copy-credits-status {
   min-height: 1.25em;
-  margin: var(--space-xs) 0 0;
   color: var(--color-muted);
   font-size: 0.875rem;
   transition: opacity 1s ease;
