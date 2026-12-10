@@ -1,0 +1,11 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "ignorePatterns": [
+    ".github/",
+    "README.md",
+    "AGENTS.md",
+    "example-film.json",
+    "index.html",
+    "src/script.js",
+  ],
+}
