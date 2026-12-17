@@ -1,5 +1,6 @@
 import Collapsible from "./components/Collapsible";
 import Lorem from "./components/Lorem";
+import SiteFooter from "./components/SiteFooter";
 import SiteHeader from "./components/SiteHeader";
 
 function App() {
@@ -79,9 +80,7 @@ function App() {
         </div>
       </main>
 
-      <footer>
-        <p className="copyright">© Matt Sturgeon 2026</p>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
