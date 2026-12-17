@@ -1,76 +1,6 @@
-import { useEffect } from "react";
+import Collapsible from "./components/Collapsible";
 
 function App() {
-  useEffect(() => {
-    const elements = document.querySelectorAll<HTMLDetailsElement>("details[data-persist=true]");
-
-    /**
-     * Initialize a persistent `<details>` element:
-     * - Load its open/closed state from `localStorage`.
-     * - Register event handlers to persist its open/closed state to `localStorage`.
-     */
-    function initPersistentDetailsElement(elem: HTMLDetailsElement) {
-      const id = elem.getAttribute("id");
-      if (!id) {
-        console.warn("Details element has no id. Skipping.", elem);
-        return undefined;
-      }
-      const key = `details-${id}-open`;
-      loadDetailsOpenState(key, elem);
-      const handleToggle = () => {
-        saveDetailsOpenState(key, elem);
-      };
-      elem.addEventListener("toggle", handleToggle);
-      return () => {
-        elem.removeEventListener("toggle", handleToggle);
-      };
-    }
-
-    /**
-     * Load the open/closed state of a `<details>` element from `localStorage` and apply it.
-     */
-    function loadDetailsOpenState(key: string, elem: HTMLDetailsElement) {
-      try {
-        const savedState = window.localStorage.getItem(key);
-        switch (savedState) {
-          case null:
-            // No saved state; retain HTML default.
-            break;
-          case "open":
-            elem.open = true;
-            break;
-          case "closed":
-            elem.open = false;
-            break;
-          default:
-            console.warn(`Unexpected saved state for key "${key}": ${savedState}`);
-            break;
-        }
-      } catch (error) {
-        console.warn(`Unable to read the saved details open state for key "${key}": ${error}`);
-      }
-    }
-
-    /**
-     * Save the open/closed state of a `<details>` element to `localStorage`.
-     */
-    function saveDetailsOpenState(key: string, elem: HTMLDetailsElement) {
-      try {
-        window.localStorage.setItem(key, elem.open ? "open" : "closed");
-      } catch (error) {
-        console.warn(`Unable to save details open state for key "${key}": ${error}`);
-      }
-    }
-
-    // Initialize persistent `<details>` elements.
-    const cleanups = Array.from(elements, initPersistentDetailsElement).filter(
-      (cleanup): cleanup is () => void => cleanup !== undefined,
-    );
-    return () => {
-      cleanups.forEach((cleanup) => cleanup());
-    };
-  }, []);
-
   return (
     <>
       <header className="site-header" aria-labelledby="site-heading">
@@ -132,8 +62,7 @@ function App() {
               </div>
             </dl>
 
-            <details id="film-credits" data-persist="true" open>
-              <summary>Credits</summary>
+            <Collapsible id="film-credits" summary="Credits" defaultOpen persist>
               <dl className="film-credits">
                 <div>
                   <dt>Director</dt>
@@ -152,7 +81,7 @@ function App() {
                   <dd>Hugo Flores</dd>
                 </div>
               </dl>
-            </details>
+            </Collapsible>
           </section>
         </div>
       </main>
