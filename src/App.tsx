@@ -11,7 +11,7 @@ function App() {
       <main>
         <div className="film-layout">
           <FilmArticle
-            title="Story"
+            title="The Quiet Cartographer"
             posterSrc="/images/film-01.svg"
             posterAlt="Poster artwork for The Quiet Cartographer"
           />
