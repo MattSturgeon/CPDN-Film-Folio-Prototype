@@ -120,6 +120,10 @@ h3 {
   margin-top: var(--space-lg);
 }
 
+.film-folio h3 {
+  color: var(--color-accent);
+}
+
 .film-details,
 .film-credits {
   margin: 0;
