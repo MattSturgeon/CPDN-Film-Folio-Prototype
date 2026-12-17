@@ -1,4 +1,5 @@
 import Collapsible from "./components/Collapsible";
+import Lorem from "./components/Lorem";
 
 function App() {
   return (
@@ -17,14 +18,7 @@ function App() {
             <img src="/images/film-01.svg" alt="Poster artwork for The Quiet Cartographer" />
 
             {/* Placeholder article: story content is not relevant to the prototype. */}
-            <p>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante
-              venenatis dapibus posuere velit aliquet.
-            </p>
-            <p>
-              Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Donec
-              ullamcorper nulla non metus auctor fringilla.
-            </p>
+            <Lorem paragraphs={2} />
           </article>
 
           <section className="card film-folio" aria-labelledby="film-folio-heading">
