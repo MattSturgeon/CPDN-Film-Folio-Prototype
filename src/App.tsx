@@ -1,12 +1,11 @@
 import Collapsible from "./components/Collapsible";
 import Lorem from "./components/Lorem";
+import SiteHeader from "./components/SiteHeader";
 
 function App() {
   return (
     <>
-      <header className="site-header" aria-labelledby="site-heading">
-        <h1 id="site-heading">The Quiet Cartographer</h1>
-      </header>
+      <SiteHeader title="The Quiet Cartographer" />
 
       <main>
         <div className="film-layout">
