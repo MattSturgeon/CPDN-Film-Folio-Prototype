@@ -1,5 +1,5 @@
 import Collapsible from "./components/Collapsible";
-import Lorem from "./components/Lorem";
+import FilmArticle from "./components/FilmArticle";
 import SiteFooter from "./components/SiteFooter";
 import SiteHeader from "./components/SiteHeader";
 
@@ -10,16 +10,11 @@ function App() {
 
       <main>
         <div className="film-layout">
-          <article className="film-story" aria-labelledby="film-story-heading">
-            <header>
-              <h2 id="film-story-heading">Story</h2>
-            </header>
-
-            <img src="/images/film-01.svg" alt="Poster artwork for The Quiet Cartographer" />
-
-            {/* Placeholder article: story content is not relevant to the prototype. */}
-            <Lorem paragraphs={2} />
-          </article>
+          <FilmArticle
+            title="Story"
+            posterSrc="/images/film-01.svg"
+            posterAlt="Poster artwork for The Quiet Cartographer"
+          />
 
           <section className="card film-folio" aria-labelledby="film-folio-heading">
             <h2 id="film-folio-heading">Film folio</h2>
