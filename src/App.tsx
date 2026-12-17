@@ -6,7 +6,7 @@ import SiteHeader from "./components/SiteHeader";
 function App() {
   return (
     <>
-      <SiteHeader title="The Quiet Cartographer" />
+      <SiteHeader />
 
       <main>
         <div className="film-layout">
