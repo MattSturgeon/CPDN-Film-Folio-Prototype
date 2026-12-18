@@ -1,60 +1,56 @@
 import Collapsible from "./Collapsible";
+import { formatRuntime } from "../lib/format-runtime";
+import type { Film } from "../data/film";
 
-function FilmFolio() {
+export interface FilmFolioProps {
+  film: Film;
+}
+
+function FilmFolio({ film }: FilmFolioProps) {
   return (
     <section className="card film-folio" aria-labelledby="film-folio-heading">
       <h2 id="film-folio-heading">Film folio</h2>
 
       <section aria-labelledby="about-heading">
         <h3 id="about-heading">About the film</h3>
-        <p>A mapmaker records disappearing paths along a changing coastline.</p>
+        <p>{film.synopsis}</p>
       </section>
 
       <dl className="film-details" aria-label="Film details">
         <div className="film-year">
           <dt>Year</dt>
-          <dd>2023</dd>
+          <dd>{film.year}</dd>
         </div>
         <div className="film-runtime">
           <dt>Runtime</dt>
-          <dd>11:24</dd>
+          <dd>{formatRuntime(film.runtimeSeconds)}</dd>
         </div>
         <div className="film-form">
           <dt>Form</dt>
-          <dd>Documentary</dd>
+          <dd>{film.form}</dd>
         </div>
         <div className="film-genre">
           <dt>Genre</dt>
-          <dd>Essay Film</dd>
+          <dd>{film.genres.join(", ")}</dd>
         </div>
         <div className="film-country">
           <dt>Country</dt>
-          <dd>Ireland</dd>
+          <dd>{film.country}</dd>
         </div>
         <div className="film-company">
           <dt>Production company</dt>
-          <dd>Lantern Field Films</dd>
+          <dd>{film.companies[0]?.name}</dd>
         </div>
       </dl>
 
       <Collapsible id="film-credits" summary="Credits" defaultOpen persist>
         <dl className="film-credits">
-          <div>
-            <dt>Director</dt>
-            <dd>Amina Adebayo</dd>
-          </div>
-          <div>
-            <dt>Producer</dt>
-            <dd>Farah Jensen</dd>
-          </div>
-          <div>
-            <dt>Cinematography</dt>
-            <dd>Gia Chen</dd>
-          </div>
-          <div>
-            <dt>Editing</dt>
-            <dd>Hugo Flores</dd>
-          </div>
+          {film.credits.map((credit) => (
+            <div key={credit.personId}>
+              <dt>{credit.role}</dt>
+              <dd>{credit.name}</dd>
+            </div>
+          ))}
         </dl>
       </Collapsible>
     </section>

@@ -2,6 +2,7 @@ import FilmArticle from "./components/FilmArticle";
 import FilmFolio from "./components/FilmFolio";
 import SiteFooter from "./components/SiteFooter";
 import SiteHeader from "./components/SiteHeader";
+import { film } from "./data/film";
 
 function App() {
   return (
@@ -10,13 +11,8 @@ function App() {
 
       <main>
         <div className="film-layout">
-          <FilmArticle
-            title="The Quiet Cartographer"
-            posterSrc="/images/film-01.svg"
-            posterAlt="Poster artwork for The Quiet Cartographer"
-          />
-
-          <FilmFolio />
+          <FilmArticle film={film} />
+          <FilmFolio film={film} />
         </div>
       </main>
 
