@@ -32,13 +32,20 @@ Do not recreate an interview page, video player or content-management system.
 ## Layout
 
 ```text
-src/
-  index.html
-  style/
-    style.css
-  images/
-example-film.json
 README.md
+index.html
+package.json
+vite.config.ts
+public/
+  images/
+src/
+  index.tsx
+  main.tsx
+  App.tsx
+  components/ # Reusable react components
+  lib/ # Reusable typescript modules
+  style/ # CSS
+    index.css
 ```
 
 Keep the prototype small and avoid adding unnecessary top-level folders,
@@ -52,7 +59,7 @@ frameworks or build tools.
 - Start with a short plan and wait for approval before changing files.
 - Make one small change at a time and explain it in plain language.
 - Do only what the issue asks.
-- Prefer clear, explicit HTML and CSS over clever shortcuts.
+- Prefer clear, explicit React components and CSS over clever shortcuts.
 - Say when you are unsure. Do not invent properties, attributes or APIs.
 - Explain any assumptions before implementing them.
 - Check the result in the browser and report how it was checked.
@@ -77,14 +84,16 @@ Do not add credentials, private information or personal data.
 
 ## HTML and CSS
 
-- Use semantic HTML.
-- Give the page one h1.
-- Use an article or section for meaningful content groups.
+- Use semantic HTML within React components.
+- Give the page one <h1> in the root component.
+- Use <section> or <article> for meaningful content groups.
 - Use heading levels in a logical order.
 - Use definition lists for labelled film facts and credits.
 - Use alt text for meaningful images.
-- Keep CSS focused and readable.
-- Reuse the existing styles and variables when they are suitable.
+- Keep CSS focused and readable; use CSS modules or styled components as appropriate.
+- Prefer semantic/structural selectors over verbose class names (for example, avoid BEM-style chains like `.film-article__sub-element` when element structure, a semantic element, or a small role hook is clearer). Scope selectors only when the style is context-specific.
+- Reuse existing design tokens (`--color-*`, `--space-*`, fonts) instead of ad-hoc values. When a value must be fixed (for example, text over always-dark artwork that should not change with theme), use a purpose-named local CSS variable rather than a raw hex value.
+- Name classes and hooks by role or content purpose, not incidental presentation (for example, `titlewrap` or `film-article-header`, not `banner` or `overlay`).
 - Preserve the current page structure unless an issue asks for a structural
   change.
 
