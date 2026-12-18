@@ -142,13 +142,12 @@ h3 {
   margin: 0 0 var(--space-md);
 }
 
-.film-story p:last-child,
-.film-folio p:last-child {
-  margin-bottom: 0;
-}
-
 .film-folio > * + * {
   margin-top: var(--space-lg);
+}
+
+.film-folio h3 {
+  color: var(--color-accent);
 }
 
 .film-details,
