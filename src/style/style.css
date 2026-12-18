@@ -98,12 +98,43 @@ h3 {
   min-width: 0;
 }
 
-.film-story img {
+.film-article-header {
+  --film-titlewrap-fg: #f7f7f7;
+  display: grid;
+  max-width: 22rem;
+  margin-bottom: var(--space-lg);
+}
+
+.film-article-header > img,
+.film-article-header > .titlewrap {
+  grid-area: 1 / 1;
+}
+
+.film-article-header > img {
   display: block;
   width: 100%;
-  max-width: 22rem;
   height: auto;
-  margin-bottom: var(--space-md);
+}
+
+.film-article-header > .titlewrap {
+  align-self: end;
+  padding: var(--space-md);
+  color: var(--film-titlewrap-fg);
+  font-family: "Montserrat", sans-serif;
+}
+
+.film-article-header .titlewrap p {
+  margin: 0;
+}
+
+.film-article-header [data-field="title"] {
+  font-size: 1.75rem;
+  line-height: 1.1;
+}
+
+.film-article-header [data-field="meta"] {
+  margin-top: var(--space-xs);
+  font-size: 0.85rem;
 }
 
 .film-story p,

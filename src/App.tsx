@@ -6,12 +6,12 @@ import SiteHeader from "./components/SiteHeader";
 function App() {
   return (
     <>
-      <SiteHeader title="The Quiet Cartographer" />
+      <SiteHeader />
 
       <main>
         <div className="film-layout">
           <FilmArticle
-            title="Story"
+            title="The Quiet Cartographer"
             posterSrc="/images/film-01.svg"
             posterAlt="Poster artwork for The Quiet Cartographer"
           />
