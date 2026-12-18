@@ -1,5 +1,5 @@
 import Lorem from "./Lorem";
-import type { Film } from "../data/film";
+import type { Film } from "../data/archive";
 
 export interface FilmArticleProps {
   film: Film;
@@ -8,7 +8,7 @@ export interface FilmArticleProps {
 function FilmArticleHeader({ film }: FilmArticleProps) {
   return (
     <header className="film-article-header" aria-labelledby="film-title">
-      <img src={film.poster} alt={film.posterAlt} />
+      {film.poster ? <img src={film.poster} alt={film.posterAlt ?? ""} /> : null}
       <div className="titlewrap">
         <h2 id="film-title" data-field="title">
           {film.title}

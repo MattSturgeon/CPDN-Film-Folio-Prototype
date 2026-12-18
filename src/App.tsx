@@ -3,9 +3,12 @@ import FilmFolio from "./components/FilmFolio";
 import SiteFooter from "./components/SiteFooter";
 import SiteHeader from "./components/SiteHeader";
 import { useDocumentTitle } from "./lib/use-document-title";
-import { film } from "./data/film";
+import { getFilm } from "./data/archive";
 
 const baseTitle = document.title;
+
+// TODO: allow changing the selected film at runtime
+const film = getFilm("film-001");
 
 function App() {
   useDocumentTitle(`${film.title} - ${baseTitle}`);

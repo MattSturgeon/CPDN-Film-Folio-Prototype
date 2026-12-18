@@ -1,6 +1,6 @@
 import Collapsible from "./Collapsible";
 import { formatRuntime } from "../lib/format-runtime";
-import type { Film } from "../data/film";
+import type { Film } from "../data/archive";
 
 export interface FilmFolioProps {
   film: Film;
@@ -39,14 +39,14 @@ function FilmFolio({ film }: FilmFolioProps) {
         </div>
         <div className="film-company">
           <dt>Production company</dt>
-          <dd>{film.companies[0]?.name}</dd>
+          <dd>{film.companies[0]?.name ?? "—"}</dd>
         </div>
       </dl>
 
       <Collapsible id="film-credits" summary="Credits" defaultOpen persist>
         <dl className="film-credits">
           {film.credits.map((credit) => (
-            <div key={credit.personId}>
+            <div key={`${credit.personId}-${credit.billing}`}>
               <dt>{credit.role}</dt>
               <dd>{credit.name}</dd>
             </div>
