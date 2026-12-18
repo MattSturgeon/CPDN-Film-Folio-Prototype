@@ -38,7 +38,7 @@ The prototype uses Montserrat and Open Sans from [Google Fonts](https://fonts.go
 
 3. **Start the dev server** – Run `npm run dev`. Vite will start a development server (by default at http://localhost:5173). The app is a React TypeScript SPA.
 
-4. **Build for production** – Run `npm run build`. This creates an optimized static bundle in the `dist/` folder.
+4. **Build for production** – Run `npm run build`. This validates the archive data, checks types and creates an optimized static bundle in the `dist/` folder.
 
 5. **Preview the production build** – Run `npm run preview` to serve the `dist/` folder locally.
 
