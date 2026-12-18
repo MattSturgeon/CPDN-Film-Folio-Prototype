@@ -11,7 +11,8 @@
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
     "typecheck": "tsc -b --noEmit",
-    "check": "npm run lint && npm run typecheck && npm run fmt:check"
+    "testsuite": "node --test",
+    "check": "npm run lint && npm run typecheck && npm run testsuite && npm run fmt:check"
   },
   "dependencies": {
     "react": "^19.3.1",
