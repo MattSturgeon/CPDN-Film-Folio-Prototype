@@ -7,17 +7,9 @@
   "editorialType": "Festival Coverage",
   "runtimeSeconds": 684,
   "form": "Documentary",
-  "genres": [
-    "Essay Film"
-  ],
-  "themes": [
-    "Memory",
-    "Place"
-  ],
-  "techniques": [
-    "Archive Footage",
-    "16mm"
-  ],
+  "genres": ["Essay Film"],
+  "themes": ["Memory", "Place"],
+  "techniques": ["Archive Footage", "16mm"],
   "country": "Ireland",
   "filmingCountry": "Ireland",
   "storyLocation": "Coast",
@@ -28,12 +20,8 @@
   "synopsis": "A mapmaker records disappearing paths along a changing coastline.",
   "poster": "images/film-01.svg",
   "posterAlt": "Poster artwork for The Quiet Cartographer",
-  "directorIds": [
-    "person-01"
-  ],
-  "companyIds": [
-    "company-01"
-  ],
+  "directorIds": ["person-01"],
+  "companyIds": ["company-01"],
   "credits": [
     {
       "personId": "person-001",
