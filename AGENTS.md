@@ -91,7 +91,9 @@ Do not add credentials, private information or personal data.
 - Use definition lists for labelled film facts and credits.
 - Use alt text for meaningful images.
 - Keep CSS focused and readable; use CSS modules or styled components as appropriate.
-- Reuse the existing styles and variables when suitable.
+- Prefer semantic/structural selectors over verbose class names (for example, avoid BEM-style chains like `.film-article__sub-element` when element structure, a semantic element, or a small role hook is clearer). Scope selectors only when the style is context-specific.
+- Reuse existing design tokens (`--color-*`, `--space-*`, fonts) instead of ad-hoc values. When a value must be fixed (for example, text over always-dark artwork that should not change with theme), use a purpose-named local CSS variable rather than a raw hex value.
+- Name classes and hooks by role or content purpose, not incidental presentation (for example, `titlewrap` or `film-article-header`, not `banner` or `overlay`).
 - Preserve the current page structure unless an issue asks for a structural
   change.
 
