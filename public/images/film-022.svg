@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 35 600 600" width="600" height="600" role="img" aria-labelledby="film-022-title">
+  <title id="film-022-title">Abstract poster artwork for the fictional short film A Very Minor Haunting</title>
+  <defs>
+    <linearGradient id="film-022-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e1214"/>
+      <stop offset="100%" stop-color="#0d0708"/>
+    </linearGradient>
+    <linearGradient id="film-022-veil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0708" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#0d0708" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0d0708" stop-opacity="0.97"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="900" fill="url(#film-022-bg)"/>
+
+  <g>
+    <rect x="52" y="90" width="496" height="39" fill="#c9503f" opacity="0.9"/>
+    <rect x="0" y="141" width="600" height="16" fill="#9e4239" opacity="0.5"/>
+    <rect x="78" y="169" width="444" height="27" fill="#9e4239" opacity="0.5"/>
+    <rect x="26" y="208" width="548" height="38" fill="#9e4239" opacity="0.5"/>
+    <rect x="104" y="258" width="392" height="15" fill="#c9503f" opacity="0.9"/>
+    <rect x="52" y="285" width="496" height="26" fill="#9e4239" opacity="0.5"/>
+    <rect x="0" y="323" width="600" height="37" fill="#9e4239" opacity="0.5"/>
+    <rect x="78" y="372" width="444" height="14" fill="#9e4239" opacity="0.5"/>
+    <rect x="26" y="398" width="548" height="25" fill="#c9503f" opacity="0.9"/>
+    <rect x="104" y="435" width="392" height="36" fill="#9e4239" opacity="0.5"/>
+    <rect x="52" y="483" width="496" height="13" fill="#9e4239" opacity="0.5"/>
+    <rect x="0" y="508" width="600" height="24" fill="#9e4239" opacity="0.5"/>
+    <rect x="78" y="544" width="444" height="35" fill="#c9503f" opacity="0.9"/>
+  </g>
+
+  <rect x="0" y="440" width="600" height="460" fill="url(#film-022-veil)"/>
+</svg>

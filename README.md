@@ -22,7 +22,7 @@ The initial prototype presents one fictional film as a React single‑page appli
 
 ## Data and Assets
 
-The prototype uses [course‑provided mock data and assets](https://github.com/glowkeeper/creative-process-software-bootcamp-nov26/tree/36c289e2bdeaf68abcda1dbae784c19071847ef0/datasets/fictional-film-archive). It does not use real Directors Notes content or assets.
+The prototype uses a vendored snapshot of [course‑provided fictional film archive data and assets](https://github.com/glowkeeper/creative-process-software-bootcamp-nov26/tree/0a0c0abef33f88df656447e219741e8750e67dff/datasets/fictional-film-archive/stage-3-connected-archive). Source, licence and refresh details are recorded in [`src/data/README.md`](src/data/README.md). It does not use real Directors Notes content or assets.
 
 Additional openly licensed assets may be considered if needed.
 
