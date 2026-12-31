@@ -4,6 +4,7 @@
     ".github/",
     "README.md",
     "AGENTS.md",
+    "src/data/archive/",
     "example-film.json",
     "index.html",
     "src/script.js",

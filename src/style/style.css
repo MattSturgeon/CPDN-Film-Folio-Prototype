@@ -123,6 +123,11 @@ h3 {
   font-family: "Montserrat", sans-serif;
 }
 
+.film-article-header:not(:has(> img)) > .titlewrap {
+  padding: 0;
+  color: var(--color-text);
+}
+
 .film-article-header .titlewrap p {
   margin: 0;
 }
