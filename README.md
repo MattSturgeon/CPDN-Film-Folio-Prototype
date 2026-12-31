@@ -32,7 +32,7 @@ The prototype uses Montserrat and Open Sans from [Google Fonts](https://fonts.go
 
 ## Development Setup
 
-1. **Prerequisites** – Node.js (>=22) and npm installed.
+1. **Prerequisites** – Node.js (>=22.18) and npm installed.
 
 2. **Install dependencies** – Run `npm install` in the project root.
 
